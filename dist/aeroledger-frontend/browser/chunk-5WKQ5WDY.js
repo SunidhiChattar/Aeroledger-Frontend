@@ -1,0 +1,1 @@
+import{q as t,r}from"./chunk-SB7ZOLYK.js";var o=r("auth"),c=t(o,e=>e.user),s=t(o,e=>e.token),l=t(o,e=>e.loading),i=t(o,e=>e.error),a=t(o,e=>e.initialized),p=t(o,e=>!!e.token&&!!e.user),u=t(c,e=>e?.role==="Compliance_Admin"||e?.role==="System_Admin");export{c as a,s as b,l as c,i as d,a as e,p as f,u as g};
